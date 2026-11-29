@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="A personal photography gallery by Thomas.">
+  <title>夏 Thomas's Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- ExifReader reads camera metadata directly in the browser. -->
+  <script src="https://cdn.jsdelivr.net/npm/exifreader@4.25.0/dist/exif-reader.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">A personal photography archive</p>
+    <h1>夏 Thomas's Gallery</h1>
+    <p class="subtitle">A collection of moments, captured and kept.</p>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <p id="photo-count" aria-live="polite">Loading photographs…</p>
+      <button id="refresh-button" type="button">Refresh gallery <span aria-hidden="true">↻</span></button>
+    </div>
+
+    <section id="gallery" class="gallery" aria-label="Photo gallery">
+      <div class="state-message">Loading your photographs…</div>
+    </section>
+  </main>
+
+  <footer>夏 Thomas's Gallery</footer>
+
+  <dialog id="lightbox" class="lightbox">
+    <button class="close-lightbox" type="button" aria-label="Close image">×</button>
+    <img id="lightbox-image" alt="">
+    <div class="lightbox-caption">
+      <strong id="lightbox-name"></strong>
+      <span id="lightbox-date"></span>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
